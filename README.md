@@ -57,7 +57,7 @@ cd MyDatabase-from-hotel
 ```bash
 docker run -d --name pg_coursework \
   -e POSTGRES_PASSWORD=postgres \
-  -p 5432:5432 \
+  -p 5434:5432 \
   postgres:17
 ```
 
